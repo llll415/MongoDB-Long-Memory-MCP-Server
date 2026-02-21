@@ -1,4 +1,4 @@
-# LLM Long-Term Memory API
+# LLM Long-Term Memory API&MCP
 
 Provides long-term memory storage for LLMs, enabling persistent storage and retrieval of user information.
 
