@@ -2,7 +2,7 @@
 
 为 LLM 提供长期记忆存储能力，支持持久化存储和检索用户信息。
 
-[English](README_EN.md) | [MCP 工具使用指南](MCP_TOOL_GUIDE.md)
+[README_EN](README_EN.md) | [MCP 工具使用指南](MCP_TOOL_GUIDE.md)
 
 ## 功能
 

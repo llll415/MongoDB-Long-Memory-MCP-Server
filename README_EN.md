@@ -2,7 +2,7 @@
 
 Provides long-term memory storage for LLMs, enabling persistent storage and retrieval of user information.
 
-[中文](README.md) | [MCP Tool Guide](MCP_TOOL_GUIDE.md)
+[中文README](README.md) | [MCP Tool Guide](MCP_TOOL_GUIDE.md)
 
 ## Features
 
@@ -106,7 +106,8 @@ Add to your MCP client configuration:
 {
   "mcpServers": {
     "long-memory": {
-      "url": "http://localhost:8100/mcp"
+      "url": "http://localhost:8100/mcp",
+      "type": "sse"
     }
   }
 }
